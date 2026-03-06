@@ -11,18 +11,6 @@ The result will look like this:
 
 ![Problem](assets/Problem.drawio.svg)
 
-## Features for now
-Acts like a proxy and sets following HTTP headers according to request:
-- `X-Rpc-Method`: `$.method`
-- `X-Rpc-Id`: `$.id`
-
-## Roadmap
-- [x] Utility headers (MVP I guess...)
-- [ ] By-Method target endpoint selection
-- [ ] Gateway functionality (By-Method routing?)
-- [ ] JSON-RPC request -> JSON request (extract params)
-- [ ] JSON response -> JSON-RPC response (result and error insertion)
-
 ## Building
 
 ### Binary

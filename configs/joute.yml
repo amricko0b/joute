@@ -1,0 +1,24 @@
+endpoints:
+  - path: "/api/v1/jsonrpc"
+    methods:
+      - name: "library.GetBook"
+        upstream: "library"
+      
+      - name: "library.AddBook"
+        upstream: "library"
+      
+      - name: "library.Ping"
+        upstream: "library"
+
+      - name: "hub.ListDevices"
+        upstream: "smarthouse"
+      
+      - name: "device.SetState"
+        upstream: "smarthouse"
+
+upstreams:
+  - name: "library"
+    mode: "gateway"
+    
+  - name: "smarthouse"
+    mode: "balancer"
